@@ -6,6 +6,8 @@ To get to know my background and technical interests visit my [about me](https:/
 Blog supporting repositories:
 * [cmake-tutorial](https://github.com/KielCruey/cmake-tutorial)
 * [cpp-tips](https://github.com/KielCruey/cpp-tips)
+* [cpp-concurrency](https://github.com/KielCruey/cpp-concurrency)
+* [dsp](https://github.com/KielCruey/dsp)
 
 # Portfolio
 [C++ Design Patterns](https://github.com/KielCruey/design-patterns)
